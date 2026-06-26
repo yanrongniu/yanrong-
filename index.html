@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="UX 设计师 Yan Rong 的黑橙科技风个人作品集网站，展示首页、作品、个人信息与关于我。" />
+    <title>Yan Rong | UX Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-mark">YR</span>
+        <span>Yan Rong</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#work">作品页</a>
+        <a href="#profile">个人信息页</a>
+        <a href="#about">关于我</a>
+      </nav>
+      <a class="nav-cta" href="mailto:hello@yanrong.design">联系合作</a>
+    </header>
+
+    <main>
+      <section id="home" class="hero section-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">UX Designer · Product Thinker · 2026</p>
+          <h1>以黑色秩序承载体验洞察，用橙色能量点亮产品增长。</h1>
+          <p class="hero-text">我专注于复杂系统体验设计、数据产品与 AI 工具界面，将用户研究、交互架构与视觉叙事整合为高转化、可落地的数字产品。</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#work">查看精选作品</a>
+            <a class="secondary-btn" href="#about">了解设计方法</a>
+          </div>
+        </div>
+        <div class="hero-panel reveal" aria-label="设计师能力概览">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="dashboard-card main-card">
+            <span class="card-label">Experience Signal</span>
+            <strong>96%</strong>
+            <p>可用性测试任务完成率提升</p>
+          </div>
+          <div class="dashboard-card floating-card top-card">
+            <span>Research</span>
+            <strong>42</strong>
+            <small>深访样本</small>
+          </div>
+          <div class="dashboard-card floating-card bottom-card">
+            <span>Prototype</span>
+            <strong>8.7</strong>
+            <small>交互满意度</small>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section-shell work-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h2>作品页：从策略到界面的完整体验闭环</h2>
+          <p>精选项目以商业目标、用户洞察、交互策略与视觉系统四条线并行推进，强调高级感、呼吸感与可衡量结果。</p>
+        </div>
+        <div class="work-grid">
+          <article class="project-card reveal">
+            <div class="project-index">01</div>
+            <h3>NeonOps AI 工作台</h3>
+            <p>为企业运营团队设计的 AI 协作平台，重构任务流、智能建议与多角色审批体验。</p>
+            <ul>
+              <li>信息架构梳理</li>
+              <li>AI Copilot 交互</li>
+              <li>设计系统搭建</li>
+            </ul>
+          </article>
+          <article class="project-card featured reveal">
+            <div class="project-index">02</div>
+            <h3>OrangePay 金融增长体验</h3>
+            <p>以黑橙高对比视觉提升信任与行动效率，优化开户、风控提示与资产概览。</p>
+            <ul>
+              <li>转化漏斗优化</li>
+              <li>可访问性规范</li>
+              <li>数据可视化</li>
+            </ul>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-index">03</div>
+            <h3>Pulse Health 移动端体验</h3>
+            <p>面向年轻用户的健康追踪 App，通过轻量动效和情绪化反馈提升长期留存。</p>
+            <ul>
+              <li>用户旅程地图</li>
+              <li>移动端原型</li>
+              <li>增长实验</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="profile" class="section-shell profile-section">
+        <div class="profile-card reveal">
+          <p class="eyebrow">Profile</p>
+          <h2>个人信息页</h2>
+          <div class="profile-list">
+            <div><span>姓名</span><strong>Yan Rong</strong></div>
+            <div><span>定位</span><strong>UX / Product Designer</strong></div>
+            <div><span>经验</span><strong>5+ 年数字产品设计</strong></div>
+            <div><span>城市</span><strong>Shanghai · Remote</strong></div>
+          </div>
+        </div>
+        <div class="skill-matrix reveal">
+          <h3>核心能力矩阵</h3>
+          <div class="skill-row"><span>用户研究</span><i style="--value: 92%"></i></div>
+          <div class="skill-row"><span>交互设计</span><i style="--value: 96%"></i></div>
+          <div class="skill-row"><span>视觉系统</span><i style="--value: 88%"></i></div>
+          <div class="skill-row"><span>产品策略</span><i style="--value: 90%"></i></div>
+        </div>
+      </section>
+
+      <section id="about" class="section-shell about-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>关于我：让每一次点击都更接近真实需求</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead reveal">我相信高级的体验不是堆叠装饰，而是用克制的视觉层级、明确的动线和细腻的反馈，让用户在复杂信息中自然完成决策。</p>
+          <div class="principles reveal">
+            <div><span>01</span><strong>洞察先行</strong><p>从访谈、数据与场景中提炼关键问题。</p></div>
+            <div><span>02</span><strong>系统落地</strong><p>用组件、规范与设计语言保证一致性。</p></div>
+            <div><span>03</span><strong>持续验证</strong><p>通过原型测试和指标复盘迭代体验。</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Yan Rong Portfolio</span>
+      <a href="mailto:hello@yanrong.design">hello@yanrong.design</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
